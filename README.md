@@ -18,7 +18,7 @@ Este é um projeto em grupo, e eu não fiz tudo sozinho.
 - Loop principal do programa (marcado no código como "LOOP PRINCIPAL / GUSTAVO"): menu com as opções "Abrir OS" e "Encerrar o dia", que se repete até o usuário encerrar, com validação da opção digitada.
 - Ideias e sugestões em outras partes do programa.
 
-As demais partes foram desenvolvidas por outros integrantes do grupo: Jonathan e Samuel.
+As demais partes foram desenvolvidas por outros integrantes do grupo: Jonathan, Samuel, Edith e Alice.
 
 ## Avaliação
 
